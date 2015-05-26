@@ -12,7 +12,7 @@ GA.Initialize("[game key]", "[secret key]");
 <br>
 Below is common example of the code placed in the **AppDelegate** class.
 
-``` objective-c  
+``` C#
  using GameAnalyticsSDK;
 
  public class AppDelegate : UIApplicationDelegate

@@ -1,0 +1,13 @@
+To download the SDK use this link or use the **Download ZIP** button from the repository.
+
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-XAMARIN/archive/master.zip)
+
+Unzip the files and do the following.
+- **GameAnalyticsSDK.Xamarin.SDK.AddIn_1.0.mpack**  
+  Xamarin SDK add-in package. Add the add-in: Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the file from where it is located
+
+- **GameAnalytics.iOS.dll**  
+  Required native iOS wrapper library for GameAnalytics. Add it to your project.
+
+<br><br>
+[**NEXT &nbsp;→**](Configure Xamarin)

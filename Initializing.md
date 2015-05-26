@@ -10,7 +10,7 @@ GA.Initialize("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is common example of the code placed in the **AppDelegate** class.
+Below is common example of the code placed in the **AppDelegate** class. This is the manual way of doing it.
 
 ``` C#
  using GameAnalyticsSDK;
@@ -47,8 +47,31 @@ Below is common example of the code placed in the **AppDelegate** class.
      }
 
      ...
-}
+ }
 ```
 
+And here is how to use the saved values from the Xamarin SDK add-in.
+
+``` C#
+ using GameAnalyticsSDK;
+
+ public class AppDelegate : UIApplicationDelegate
+ {
+     ...
+
+     public override bool FinishedLaunching(UIApplication application, NSDictionary launchOptions)
+     {
+
+         // ... other code from your project ...
+
+         // Initialize from json
+         GA.InitializeFromJson(GA_Config.Json);
+
+         return true;
+     }
+
+     ...
+ }
+```
 <br><br>
 [**NEXT &nbsp;→**](About Events)

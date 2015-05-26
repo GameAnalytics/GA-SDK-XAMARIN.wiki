@@ -11,7 +11,7 @@ To add a custom error event call the following function:
 Field         | Type     | Description    | Example
 :------------ | :------- | :------------- | :-----------
 severity      | enum     | Severity of error | GAErrorSeverity.Debug<br>GAErrorSeverity.Info<br> GAErrorSeverity.Warning<br>GAErrorSeverity.Error<br>GAErrorSeverity.Critical  
-message       | string   | Error message (can be nil) | "Error when entering level12"
+message       | string   | Error message (can be nbull) | "Error when entering level12"
  
 <br>
 > :information_source:  

@@ -7,7 +7,10 @@ Unzip the files and do the following.
   Xamarin SDK add-in package. Add the add-in: Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the file from where it is located
 
 - **GameAnalytics.iOS.dll**  
-  Required native iOS wrapper library for GameAnalytics. Add it to your project.
+  Required native iOS wrapper library for GameAnalytics. Add it to your iOS project.
+
+- **GameAnalytics.Android.dll**  
+  Required native Android wrapper library for GameAnalytics. Add it to your Android project.
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Xamarin)

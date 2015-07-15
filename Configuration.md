@@ -10,7 +10,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` C#
  // Set build version
- GA.SetBuild("alpha 0.1.0");
+ GameAnalytics.SetBuild("alpha 0.1.0");
 ```
 
 <br>
@@ -24,13 +24,13 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 ``` C#
- GA.SetAvailableResourceCurrencies("gems", "gold");
- GA.SetAvailableResourceItemTypes("boost", "lives");
+ GameAnalytics.SetAvailableResourceCurrencies("gems", "gold");
+ GameAnalytics.SetAvailableResourceItemTypes("boost", "lives");
 
  // Set available custom dimensions
- GA.SetAvailableCustomDimensions01("ninja", "samurai");
- GA.SetAvailableCustomDimensions02("whale", "dolphin");
- GA.SetAvailableCustomDimensions03("horde", "alliance");
+ GameAnalytics.SetAvailableCustomDimensions01("ninja", "samurai");
+ GameAnalytics.SetAvailableCustomDimensions02("whale", "dolphin");
+ GameAnalytics.SetAvailableCustomDimensions03("horde", "alliance");
 ```
 <!--
 **Engine Version**

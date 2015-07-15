@@ -5,7 +5,7 @@ When the player then finishes the attempt a **fail** or **complete** event shoul
 
 Add a progression **start** event.
 ``` C#
- GA.NewProgressionEvent(GAProgressionStatus.Start, "world01", "stage01", "level01");
+ GameAnalytics.NewProgressionEvent(GAProgressionStatus.Start, "world01", "stage01", "level01");
 ```
 
 It is not required to use all 3 if your game does not have them.<br>

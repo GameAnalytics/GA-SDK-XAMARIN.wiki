@@ -1,11 +1,11 @@
 ##Settings  
-To access settings you need to right-click on your project, choose **Options** in the context menu, scroll down to the **GameAnalytics** section and click on **Setup**.
+To access settings you need to right-click on your project, choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Settings is divided into the menu items **Setup**, **Custom** and **Advanced**.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
 
 <br>
-##Account
-On the account tab you can **sign up** or **login** to a GameAnalytics account directly in the editor.
+##Sign up and login
+You can **sign up** or **login** to a GameAnalytics account directly in Xamarin from any of the menu items.
 
 > :information_source: <br>
 > Read [here](Sign up and login) about signup and login through the editor.
@@ -13,7 +13,6 @@ On the account tab you can **sign up** or **login** to a GameAnalytics account d
 <br>
 ##Setup
 In the Setup tab you specify the **game keys** and the **build** version.  
-Additionally you can configure available **custom dimensions** and **resource types**.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png?1=1)
 
@@ -32,6 +31,10 @@ Recommended to use a 3 digit version like [major].[minor].[patch]
 > :information_source:  
 > The build version should be used for changing **production** builds of the game.  
 > We recommend creating a separate game when **implementing** or **testing** the SDK.
+
+<br>
+##Custom
+Here you can configure available **custom dimensions** and **resource types**.
 
 <br>
 ######Custom Dimensions
@@ -59,17 +62,6 @@ Enable this to catch error and exception messages within Unity when the game is 
 
 > :information_source:  
 > After a game has been launched it will only send a maximum of **10** error events automatically. Some games can generate a lot of exceptions and this cap will prevent degraded performance and unintended bandwidth usage.  
-
-<br>
-######Submit Average FPS
-Enable this to calculate and submit average FPS automatically.
-The frame rendering will be monitored during an interval of **20** seconds. Then a **design** event called **GA:AverageFPS** is submitted with the average FPS as a value.
-
-<br>
-######Submit Critical FPS
-The **average** FPS is useful for general performance overview, but it will not detect critical FPS **drops**. These drops are often more noticeable by players versus a low (but steady) average FPS.  
-
-Enable the **critical fps** detection to submit an event when sudden drops in FPS are detected. This is done by calculating average FPS over the last second. If this should drop below **10** it will register this occurrence internally. After **20** seconds it will select the lowest critical FPS registered (if any) and submit a **design** event called **GA:CriticalFPS** with the critical average FPS.
 
 <br>
 ####Debug Settings

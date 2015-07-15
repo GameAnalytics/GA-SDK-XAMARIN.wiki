@@ -11,17 +11,17 @@ During the game it is possible to set information about your users that will the
 <br>
 Set gender.
 ``` C#
- GA.SetGender(GAGender.Female);
+ GameAnalytics.SetGender(GAGender.Female);
 ```
 
 Set birthyear.
 ``` C#
- GA.SetBirthYear(1980);
+ GameAnalytics.SetBirthYear(1980);
 ```
 
 Set Facebook ID.
 ``` C#
- GA.SetFacebookId("123456789012345");
+ GameAnalytics.SetFacebookId("123456789012345");
 ```
 
 <br>

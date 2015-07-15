@@ -29,19 +29,19 @@ Below is common example of the code placed in the **AppDelegate** class. This is
          GameAnalytics.SetVerboseLog(false);
 
          // Set build version
-         GA.SetBuild("0.1.0");
+         GameAnalytics.SetBuild("0.1.0");
 
          // Set available virtual currencies and item types
-         GA.SetAvailableResourceCurrencies("gems", "gold");
-         GA.SetAvailableResourceItemTypes("boost", "lives");
+         GameAnalytics.SetAvailableResourceCurrencies("gems", "gold");
+         GameAnalytics.SetAvailableResourceItemTypes("boost", "lives");
 
          // Set available custom dimensions
-         GA.SetAvailableCustomDimensions01("ninja", "samurai");
-         GA.SetAvailableCustomDimensions02("whale", "dolphin");
-         GA.SetAvailableCustomDimensions03("horde", "alliance");
+         GameAnalytics.SetAvailableCustomDimensions01("ninja", "samurai");
+         GameAnalytics.SetAvailableCustomDimensions02("whale", "dolphin");
+         GameAnalytics.SetAvailableCustomDimensions03("horde", "alliance");
 
          // Initialize
-         GA.Initialize("[game key]", "[secret key]");
+         GameAnalytics.Initialize("[game key]", "[secret key]");
 
          return true;
      }
@@ -65,7 +65,7 @@ And here is how to use the saved values from the Xamarin SDK add-in.
          // ... other code from your project ...
 
          // Initialize from json
-         GA.InitializeFromJson(GA_Config.Json);
+         GameAnalytics.InitializeFromJson(GA_Config.Json);
 
          return true;
      }

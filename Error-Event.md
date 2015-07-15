@@ -4,7 +4,7 @@ Used to track custom error events in the game. You can group the events by sever
 
 To add a custom error event call the following function:
 ``` C#
- GA.NewErrorEvent(GAErrorSeverity.Debug, "Something went bad in some of the smelly code!");
+ GameAnalytics.NewErrorEvent(GAErrorSeverity.Debug, "Something went bad in some of the smelly code!");
 ```
 <br>
 

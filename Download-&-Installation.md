@@ -15,4 +15,4 @@ Unzip the files and do the following.
   Required native Android wrapper library for GameAnalytics. Add it to your Android project.
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Xamarin)
+[**NEXT &nbsp;→**](Sign up and login)

@@ -6,24 +6,24 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 **source** (add) Gem currency from an in-app purchase.
 ``` C#
- GA.NewResourceEvent(GAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
+ GameAnalytics.NewResourceEvent(GAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
 ````
 
 **sink** (subtract) Gem currency to buy an item.
 ``` C#
- GA.NewResourceEvent(GAResourceFlowType.Sink, "Gems", 400, "Weapons", "SwordOfFire");
+ GameAnalytics.NewResourceEvent(GAResourceFlowType.Sink, "Gems", 400, "Weapons", "SwordOfFire");
 ````
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ``` C#
- GA.NewResourceEvent(GAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+ GameAnalytics.NewResourceEvent(GAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
- GA.NewResourceEvent(GAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+ GameAnalytics.NewResourceEvent(GAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` C#
- GA.NewResourceEvent(GAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+ GameAnalytics.NewResourceEvent(GAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
 ```
 
 <br>

@@ -18,7 +18,7 @@ In the Setup tab you specify the **game keys** and the **build** version.
 
 <br>
 ######Game Key + Secret Key
-For each platform you need to configure a set of game keys.
+For each platform (iOS / Android) you need to configure a set of game keys.
 > :information_source:  
 > **game key** is a unique identifier for your game.  
 > **secret key** is used to protect event data from being tampered with as it travels to the GameAnalytics servers. 

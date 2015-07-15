@@ -77,4 +77,4 @@ The **verbose log** will output the event JSON data that is being sent to the Ga
 
 
 <br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+[**NEXT &nbsp;→**](Configure Xamarin)

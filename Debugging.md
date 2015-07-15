@@ -10,7 +10,7 @@ This will print short messages when some action is being performed by the SDK. S
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 ``` C#
- GA.SetInfoLog(true);
+ GameAnalytics.SetInfoLog(true);
 ```
 
 ``` ShellSession
@@ -25,7 +25,7 @@ The verbose log will enable console output of each event (all fields) in JSON st
 
 Enable verbose log when troubleshooting events.
 ``` C#
- GA.SetVerboseLog(true);
+ GameAnalytics.SetVerboseLog(true);
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
@@ -33,11 +33,11 @@ This can result in a lot of text. When troubleshooting/debugging events it is th
 Troubleshooting example.
 ``` C#
  // enable verbose log
- GA.SetVerboseLog(true);
+ GameAnalytics.SetVerboseLog(true);
  // add event you need to troubnleshoot / inspect
- GA.NewDesignEvent("Some:Event", 100);
+ GameAnalytics.NewDesignEvent("Some:Event", 100);
  // disable verbose log 
- GA.SetVerboseLog(false);
+ GameAnalytics.SetVerboseLog(false);
 
 ```
 

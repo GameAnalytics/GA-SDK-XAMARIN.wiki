@@ -8,7 +8,7 @@ To access settings you need to right-click on your project, choose **Options** i
 You can **sign up** or **login** to a GameAnalytics account directly in Xamarin from any of the menu items.
 
 > :information_source: <br>
-> Read [here](Sign up and login) about signup and login through the editor.
+> Read [here](Sign up and login) about signup and login through Xamarin.
 
 <br>
 ##Setup

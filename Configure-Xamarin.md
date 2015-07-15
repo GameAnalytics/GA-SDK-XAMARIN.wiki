@@ -4,4 +4,4 @@ To use the SDK in Xamarin it is recommended, for your own convenience, that you 
 Now you are ready to write some code!
 
 <br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+[**NEXT &nbsp;→**](Settings)

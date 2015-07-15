@@ -3,6 +3,7 @@ SETUP
 ----------------------------------
 - [Download & Installation](Download & Installation)
 - [Configure Xamarin](Configure Xamarin)
+- [Settings](Settings)
 
 INITIALIZE SDK
 ----------------------------------

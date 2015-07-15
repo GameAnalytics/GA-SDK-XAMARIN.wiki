@@ -2,7 +2,7 @@ Call this method to initialize using the **game key** and **game secret** for yo
 
 ``` C#
 // Initialize
-GA.Initialize("[game key]", "[secret key]");
+GameAnalytics.Initialize("[game key]", "[secret key]");
 ``` 
 
 >:bulb:  
@@ -25,8 +25,8 @@ Below is common example of the code placed in the **AppDelegate** class. This is
          // ... other code from your project ...
 
          // Enable implementation log (disable in production)
-         GA.SetInfoLog(true);
-         GA.SetVerboseLog(false);
+         GameAnalytics.SetInfoLog(true);
+         GameAnalytics.SetVerboseLog(false);
 
          // Set build version
          GA.SetBuild("0.1.0");

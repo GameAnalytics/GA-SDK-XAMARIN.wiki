@@ -13,7 +13,7 @@ You will be automatically logged in afterwards.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/sign_up.png)
 
-After you have signed up you will be asked to create a game. If your game is already published and on an app store you can search for it using the provided search field or else you can create it manually.
+After you have signed up you will be asked to create a game. If your game is already published and in the app store, you can search for it using the provided app store search or you can create a new game.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/appfigures_search.png?) ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/add_game_appfigures.png)
 

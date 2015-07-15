@@ -1,5 +1,5 @@
 ##Settings  
-To access settings you need to locate and select the **Settings** gameobject. Settings can be found under Resources/GameAnalytics or by going to the menu **Window → GameAnalytics → Select Settings**.
+To access settings you need to right-click on your project and choose locate and select the **Settings** gameobject. Settings can be found under Resources/GameAnalytics or by going to the menu **Window → GameAnalytics → Select Settings**.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
 

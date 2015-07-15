@@ -58,7 +58,7 @@ When submitting resource events you specify a **resource currency** and **resour
 
 <br>
 ######Submit Errors
-Enable this to catch error and exception messages within Unity when the game is running and submit them to GameAnalytics. This is useful for discovering unforeseen issues after the game has been launched. It will submit an `error` event using the type **error**, **warning** or **critical**.  
+Enable this to catch error and exception messages within Xamarin when the game is running and submit them to GameAnalytics. This is useful for discovering unforeseen issues after the game has been launched. It will submit an `error` event using the type **error**, **warning** or **critical**.  
 
 > :information_source:  
 > After a game has been launched it will only send a maximum of **10** error events automatically. Some games can generate a lot of exceptions and this cap will prevent degraded performance and unintended bandwidth usage.  
@@ -66,14 +66,6 @@ Enable this to catch error and exception messages within Unity when the game is 
 <br>
 ####Debug Settings
 The SDK is designed to be as silent as possible and use few resources. You will therefore not get much information by default when actions or errors occur.  
-
-The SDK consist of Unity code (C# wrapper) that call code inside some native libraries (iOS / Android). When playing in the editor the native code is **not** compiled/used. To get the detailed console output  **generated from native code** it is needed to compile/launch the game in native.
-
-
-######Info Log Editor
-When playing in the editor you will get output whenever an event is **added from Unity code**. It will **not** submit (from native code) as this part of the SDK is not compiled when playing in the editor. The events are not validated yet and you will therefore not get any errors related to validation or authentication.  
-> :information_source:
-> Use editor debugging when implementing events into your game to verify events are called at the correct place and with the intended data.
 
 <br>
 ######Info Log Build

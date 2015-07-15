@@ -6,12 +6,12 @@ Every game is special. Therefore some needed events might not be covered by our 
 <br>
 To add a design event call the following method.
 ``` C#
- GA.NewDesignEvent("Kill:Sword:Robot");
+ GameAnalytics.NewDesignEvent("Kill:Sword:Robot");
 ```
 
 It is also possible to add a float value to the event.
 ``` C#
- GA.NewDesignEvent("BossFights:FireLord:KillTimeUsed", 234);
+ GameAnalytics.NewDesignEvent("BossFights:FireLord:KillTimeUsed", 234);
 ```
 
 <br>

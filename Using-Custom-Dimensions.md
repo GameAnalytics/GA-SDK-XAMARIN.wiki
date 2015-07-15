@@ -11,9 +11,9 @@ During the game it is possible to set the **active** value for each custom dimen
 
 Setting each custom dimension.
 ``` C#
- GA.SetCustomDimension01("ninja");
- GA.SetCustomDimension02("dolphin");
- GA.SetCustomDimension03("horde");
+ GameAnalytics.SetCustomDimension01("ninja");
+ GameAnalytics.SetCustomDimension02("dolphin");
+ GameAnalytics.SetCustomDimension03("horde");
 ```
 
 Field            | Type    | Description | Example

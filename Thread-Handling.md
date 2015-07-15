@@ -9,11 +9,11 @@ Consider this example with 3 calls.
 
 ``` C#
 // Configure build version
-GA.SetBuild("0.1.0");
+GameAnalytics.SetBuild("0.1.0");
 // Initialize
-GA.Initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
+GameAnalytics.Initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
 // Add Design event
-GA.NewDesignEvent("Some:Event");
+GameAnalytics.NewDesignEvent("Some:Event");
 ``` 
 
 The SetBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queue will make sure each task is finished before preceding to the next one.

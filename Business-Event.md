@@ -10,7 +10,7 @@ Business event with receipt
 -------------------------
 When an in-app purchase is completed you should call the following method to add a business event.
 ``` C#
- GA.NewBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", **receipt string**, false);
+ GameAnalytics.NewBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", **receipt string**, false);
 ```
 
 <br>
@@ -36,7 +36,7 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 > Using this method on **iOS6.x** devices will cause the business event to be ignored.
 
 ``` C#
- GA.NewBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", null, true);
+ GameAnalytics.NewBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", null, true);
 ```
 
 <br>

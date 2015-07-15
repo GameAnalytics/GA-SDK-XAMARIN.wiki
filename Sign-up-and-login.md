@@ -20,7 +20,7 @@ After you have signed up you will be asked to create a game. If your game is alr
 ##Login
 To login right-click on your project and choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Under any of the menu item in this section you can click on the **Login** button to open the login dialog and enter your credentials.
 
-After login under the **Setup** menu item you can select a studio/game/platform from dropdown elements. When selected the **game key** and **secret key** will be automatically fetched and configured.
+After succesful login under the **Setup** menu item you can select a studio and game. When a game is selected, the **game key** and **secret key** will be automatically fetched and configured.
 
 > :information_source:  
 > Once a game has been created it can take a few minutes before the GameAnalytics servers will accept events for that game.  

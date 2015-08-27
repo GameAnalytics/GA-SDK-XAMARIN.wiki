@@ -130,7 +130,7 @@ Android:
 
          // Initialize from json
          GAPlatform.InitializeWithActivity(this);
-	 GameAnalytics.InitializeFromJson(GA_Config.Json);
+         GameAnalytics.InitializeFromJson(GA_Config.Json);
      }
 
      ...

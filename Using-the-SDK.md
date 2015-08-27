@@ -4,7 +4,7 @@ Now we should be ready for adding code to activate the SDK!
 2. initialization
 3. adding events or changing dimensions
 
-The **configuration** and **initialization** steps should be called inside the **FinishedLaunching** located in the **AppDelegate** class for iOS class and inside ** OnCreate** located in the **MainActivity** class for Android.
+The **configuration** and **initialization** steps should be called inside the **FinishedLaunching** located in the **AppDelegate** class for iOS class and inside **OnCreate** located in the **MainActivity** class for Android.
 
 <br>
 On **Android** before doing any configuration of initialization you should initialize with application context like this:

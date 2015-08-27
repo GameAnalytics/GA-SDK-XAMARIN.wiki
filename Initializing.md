@@ -10,8 +10,9 @@ GameAnalytics.Initialize("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is common example of the code placed in the **AppDelegate** class. This is the manual way of doing it.
+Below is common example for Android and iOS. This is the manual way of doing it.
 
+iOS:
 ``` C#
  using GameAnalyticsSDK;
 
@@ -50,6 +51,45 @@ Below is common example of the code placed in the **AppDelegate** class. This is
  }
 ```
 
+Android:
+``` C#
+ using GameAnalyticsSDK;
+
+ public class MainActivity : Activity
+ {
+     ...
+
+     protected override void OnCreate (Bundle bundle)
+     {
+
+         // ... other code from your project ...
+
+         // Enable implementation log (disable in production)
+         GameAnalytics.SetInfoLog(true);
+         GameAnalytics.SetVerboseLog(false);
+
+         // Set build version
+         GameAnalytics.SetBuild("0.1.0");
+
+         // Set available virtual currencies and item types
+         GameAnalytics.SetAvailableResourceCurrencies("gems", "gold");
+         GameAnalytics.SetAvailableResourceItemTypes("boost", "lives");
+
+         // Set available custom dimensions
+         GameAnalytics.SetAvailableCustomDimensions01("ninja", "samurai");
+         GameAnalytics.SetAvailableCustomDimensions02("whale", "dolphin");
+         GameAnalytics.SetAvailableCustomDimensions03("horde", "alliance");
+
+         // Initialize
+         GAPlatform.InitializeWithActivity(this);
+         GameAnalytics.Initialize("[game key]", "[secret key]");
+
+         return true;
+     }
+
+     ...
+ }
+```
 And here is how to use the saved values from the Xamarin SDK add-in.
 
 iOS:

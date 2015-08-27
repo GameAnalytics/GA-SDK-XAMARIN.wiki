@@ -7,9 +7,9 @@ Now we should be ready for adding code to activate the SDK!
 The **configuration** and **initialization** steps should be called inside the **FinishedLaunching** located in the **AppDelegate** class for iOS class and inside **OnCreate** located in the **MainActivity** class for Android.
 
 <br>
-On **Android** before doing any configuration of initialization you should initialize with application context like this:
+On **Android** before doing any configuration of initialization you should initialize with the main activity like this:
 ``` C#
- GAPlatform.InitializeWithContext(Application.Context);
+ GAPlatform.InitializeWithActivity(this);
 ```
 
 <br>

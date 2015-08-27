@@ -52,6 +52,7 @@ Below is common example of the code placed in the **AppDelegate** class. This is
 
 And here is how to use the saved values from the Xamarin SDK add-in.
 
+iOS:
 ``` C#
  using GameAnalyticsSDK;
 
@@ -68,6 +69,28 @@ And here is how to use the saved values from the Xamarin SDK add-in.
          GameAnalytics.InitializeFromJson(GA_Config.Json);
 
          return true;
+     }
+
+     ...
+ }
+```
+
+Android:
+``` C#
+ using GameAnalyticsSDK;
+
+ public class MainActivity : Activity
+ {
+     ...
+
+     protected override void OnCreate (Bundle bundle)
+     {
+
+         // ... other code from your project ...
+
+         // Initialize from json
+         GAPlatform.InitializeWithActivity(this);
+	 GameAnalytics.InitializeFromJson(GA_Config.Json);
      }
 
      ...

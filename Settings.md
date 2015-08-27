@@ -12,7 +12,7 @@ You can **sign up** or **login** to a GameAnalytics account directly in Xamarin 
 
 <br>
 ##Setup
-In the Setup tab you specify the **game keys** and the **build** version.  
+In the Setup tab you specify the **game keys**, **secret keys** and the **build** version for each platform.  
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png?1=1)
 

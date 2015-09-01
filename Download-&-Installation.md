@@ -16,6 +16,9 @@ To install the add-in do the following depending on what OS you are on:
 - **Mac:** Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the file from where it is located
 - **Windows:** Tools -> Add-in Manager... -> Install from file... -> Select the file from where it is located
 
+> :information_source: 
+> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a know bug in Xamarin. Just disregard it.
+
 ## SDK library files
 
 ### Xamarin Component Store (recommended)

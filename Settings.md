@@ -1,7 +1,7 @@
 ##Settings  
 To access settings you need to right-click on your project, choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Settings is divided into the menu items **Setup**, **Custom** and **Advanced**.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/context_menu.png)
 
 <br>
 ##Sign up and login
@@ -14,7 +14,7 @@ You can **sign up** or **login** to a GameAnalytics account directly in Xamarin 
 ##Setup
 In the Setup tab you specify the **game keys**, **secret keys** and the **build** version for each platform.  
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png?1=1)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/setup.png)
 
 <br>
 ######Game Key + Secret Key
@@ -47,12 +47,12 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 ######Resource Types
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/custom_dimensions_and_resources.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/custom.png)
 
 <br>
 ##Advanced
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/advanced.png)  
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/advanced.png)  
 
 ####Advanced Settings
 

@@ -11,11 +11,11 @@ To sign up within Xamarin right-click on your project and choose **Options** in 
 During this process an account will be created with a studio containing one game.  
 You will be automatically logged in afterwards.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/sign_up.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/sign_up.png)
 
 After you have signed up you will be asked to create a game. If your game is already published and in the app store, you can search for it using the provided app store search or you can create a new game.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/appfigures_search.png?) ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/add_game_appfigures.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/appfigures_search.png) ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/add_game_appfigures.png)
 
 ##Login
 To login right-click on your project and choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Under any of the menu item in this section you can click on the **Login** button to open the login dialog and enter your credentials.

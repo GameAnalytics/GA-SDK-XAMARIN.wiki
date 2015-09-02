@@ -17,7 +17,9 @@ To install the add-in do the following depending on what OS you are on:
 - **Windows:** Tools -> Add-in Manager... -> Install from file... -> Select the file from where it is located
 
 > :information_source: 
-> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a know bug in Xamarin. Just disregard it.
+> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known bug. Just disregard it.
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/installation_failed.png)
 
 ## SDK library files
 

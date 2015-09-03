@@ -9,12 +9,12 @@ You need two parts to get the most out of the SDK for Xamarin: The add-in and th
 
 <br/>
 ## Add-in package download
-Download the latest add-in package directly from our servers.<br/>
+Download the latest add-in package directly from the github repository.<br/>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-XAMARIN/archive/master.zip)
 
-To install the add-in do the following depending on what OS you are on:
-- **Mac:** Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the file from where it is located
-- **Windows:** Tools -> Add-in Manager... -> Install from file... -> Select the file from where it is located
+Unzip the downloaded file and take note of the .mpack file location. To install the add-in do the following depending on what OS you are on:
+- **Mac:** Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the .mpack file from where the is located
+- **Windows:** Tools -> Add-in Manager... -> Install from file... -> Select the .mpack file from where it is located
 
 > :information_source: 
 > Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known bug. Just disregard it.

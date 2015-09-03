@@ -1,4 +1,4 @@
-##Configure Xamarin  
+## Configure Xamarin
 To access settings you need to right-click on your project, choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Settings is divided into the menu items **Setup**, **Custom** and **Advanced**.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/context_menu.png)

@@ -4,13 +4,6 @@ To access settings you need to right-click on your project, choose **Options** i
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/context_menu.png)
 
 <br>
-##Sign up and login
-You can **sign up** or **login** to a GameAnalytics account directly in Xamarin from any of the menu items.
-
-> :information_source: <br>
-> Read [here](Sign up and login) about sign up and login through Xamarin.
-
-<br>
 ##Setup
 In the Setup tab you specify the **game keys**, **secret keys** and the **build** version for each platform.  
 

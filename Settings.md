@@ -3,6 +3,8 @@ To access settings you need to right-click on your project, choose **Options** i
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/context_menu.png)
 
+Once you are finished with configuring everything you can click on "Save changes" under any of the panels, this will create or update the GA_Config.cs file. When clicking 'OK' in the Options pop-up window the settings values will be saved in the GA.addin.config file under the project for saving the values for next time you open the Options window.
+
 <br>
 ##Setup
 In the Setup tab you specify the **game keys**, **secret keys** and the **build** version for each platform.  
@@ -67,7 +69,6 @@ The **info log** will output basic information about what is happening when your
 <br>
 ######Verbose Log Build
 The **verbose log** will output the event JSON data that is being sent to the GameAnalytics servers when your game is built for native.
-
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Xamarin)

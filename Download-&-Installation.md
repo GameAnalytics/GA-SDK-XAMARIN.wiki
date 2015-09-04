@@ -1,7 +1,7 @@
 You need two parts to get the most out of the SDK for Xamarin: The add-in and the SDK library files.
 
 > :information_source: 
-> Both parts can be downloaded directly from the Github repository. It is recommended to get the SDK library files from the Xamarin Component Store to get automatic notifications when new versions of the SDK is available (requires NuGet Xamarin add-in installed).
+> Both parts can be downloaded directly from the Github repository. It is recommended to get the SDK library files from the Xamarin Component Store to get automatic notifications when new versions of the SDK is available.
 
 <br/>
 > :warning: 

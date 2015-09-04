@@ -71,4 +71,4 @@ The **info log** will output basic information about what is happening when your
 The **verbose log** will output the event JSON data that is being sent to the GameAnalytics servers when your game is built for native.
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Xamarin)
+[**NEXT &nbsp;→**](Using the SDK)

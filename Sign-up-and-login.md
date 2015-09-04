@@ -27,4 +27,4 @@ After succesful login under the **Setup** menu item you can select a studio and 
 > You can of course always create games manually in our [tool](http://go.gameanalytics.com) and locate the keys in the game settings.
 
 <br><br>
-[**NEXT &nbsp;→**](Settings)
+[**NEXT &nbsp;→**](Configure Xamarin)

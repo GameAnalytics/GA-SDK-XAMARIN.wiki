@@ -31,6 +31,8 @@ Recommended to use a 3 digit version like [major].[minor].[patch]
 ##Custom
 Here you can configure available **custom dimensions** and **resource types**.
 
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/custom.png)
+
 <br>
 ######Custom Dimensions
 During gameplay it is possible to set values for 3 different custom dimensions. For each **custom dimension** it is needed specify a whitelist. You cannot set a **custom dimension** value unless it is specified here first.
@@ -41,8 +43,6 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 <br>
 ######Resource Types
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
-
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/custom.png)
 
 <br>
 ##Advanced

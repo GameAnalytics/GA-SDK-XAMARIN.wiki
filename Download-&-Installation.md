@@ -33,7 +33,7 @@ To install the SDK library files from the Xamarin Component Store do the followi
 5. Click on **Add to App** to add the component to your project
 
 > :information_source: 
-> Make sure to update the installed packages to the latest version by right-clicing on the **Packages** and choose **Update**.
+> Make sure to update the installed packages to the latest version by right-clicking on the **Packages** and choose **Update**.
 
 ### Github repository
 To install the SDK library files from the Github repository do the following:

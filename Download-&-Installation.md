@@ -1,26 +1,32 @@
-You need two parts to get the most out of the SDK for Xamarin: The add-in and the SDK library files.
+You need two parts to get the most out of the SDK for Xamarin.
 
-> :information_source: 
-> Both parts can be downloaded directly from the Github repository. It is recommended to get the SDK library files from the Xamarin Component Store to get automatic notifications when new versions of the SDK is available.
+- add-in (providing settings management)
+- SDK library files
+
+> :information_source:  
+> Both parts can be downloaded directly from the Github repository.  
+> It is recommended to get the SDK library files from the **Xamarin Component Store** to get automatic notifications when new versions of the SDK is available.
 
 <br/>
-> :warning: 
-> When building for iOS the SDK only supports iOS Unified builds.
+> :warning:  
+> When building for iOS the SDK only supports **iOS Unified builds**.
 
 <br/>
 ## Add-in package download
-Download the latest add-in package directly from the github repository.<br/>
+Download the latest add-in package directly from the github repository.  
+<br/>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-XAMARIN/archive/master.zip)
 
 Unzip the downloaded file and take note of the .mpack file location. To install the add-in do the following depending on what OS you are on:
 - **Mac:** Xamarin Studio -> Add-in Manager... -> Install from file... -> Select the .mpack file from where the is located
 - **Windows:** Tools -> Add-in Manager... -> Install from file... -> Select the .mpack file from where it is located
 
-> :information_source: 
-> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known bug. Just disregard it.
+> :information_source:  
+> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known Xamarin bug. Just disregard it.  
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/installation_failed.png)
 
+<br>
 ## SDK library files
 
 ### Xamarin Component Store (recommended)
@@ -32,7 +38,7 @@ To install the SDK library files from the Xamarin Component Store do the followi
 4. Click on the newly found component
 5. Click on **Add to App** to add the component to your project
 
-> :information_source: 
+> :information_source:  
 > Make sure to update the installed packages to the latest version by right-clicking on the **Packages** and choose **Update**.
 
 ### Github repository
@@ -47,11 +53,17 @@ To install the SDK library files from the Github repository do the following:
   - **iOS:**
     - GameAnalytics.iOS.dll
 
-> :information_source: 
-> For Android you must also the following packages: Xamarin.Android.Support.v4, Xamarin.Android.Support.v7.AppCompat, Xamarin.GooglePlayServices.Analytics and Xamarin.GooglePlayServices.Base (right-click on **Packages** folder and choose **Add packages...**)
+> :information_source:  
+> For Android you must also add some additional packages. 
+> Right-click on **Packages** folder, choose **Add packages...** and add the following.
+> 
+> Xamarin.Android.Support.v4  
+> Xamarin.Android.Support.v7.AppCompat  
+> Xamarin.GooglePlayServices.Analytics  
+> Xamarin.GooglePlayServices.Base  
 
 <br/>
-> :information_source: 
+> :information_source:  
 > Target Android version must API level 22 or higher and for iOS 8.1 or higher
 
 <br><br>

@@ -7,7 +7,7 @@ Once you are finished with configuring everything you can click on "Save changes
 
 <br>
 > :information_source:
-> Remember to set following permissions for the application (under Android Application): AccessNetworkState, Internet, ReadExternalStorage and WriteExternalStorage
+> ANDROID GAMES: Remember to set following permissions for the application (under Android Application): AccessNetworkState, Internet, ReadExternalStorage and WriteExternalStorage
 
 <br>
 ##Setup

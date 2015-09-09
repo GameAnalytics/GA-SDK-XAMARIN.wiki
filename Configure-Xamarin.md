@@ -70,5 +70,9 @@ The **info log** will output basic information about what is happening when your
 ######Verbose Log Build
 The **verbose log** will output the event JSON data that is being sent to the GameAnalytics servers when your game is built for native.
 
+<br>
+> :information_source:
+> Remember to set following permissions for the application (under Android Application): AccessNetworkState, Internet, ReadExternalStorage and WriteExternalStorage
+
 <br><br>
 [**NEXT &nbsp;→**](Using the SDK)

@@ -4,7 +4,7 @@ To use GameAnalytics you need a **game key** and a **game secret** for each plat
 > **game key** is a unique identifier for your game.  
 > **secret key** is used to protect event data from being tampered with as it travels to the GameAnalytics servers. 
 
-It's possible to **sign up** and **login** in Xamarin Studio.
+Using the Xamarin Studio add-in (settings) it is possible to **sign up**/**login** and then create/retrieve these keys automatically.  
 
 ##Sign up
 To sign up within Xamarin right-click on your project and choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Under any of the menu item in this section you can click on the **Sign up** button to sign up.  

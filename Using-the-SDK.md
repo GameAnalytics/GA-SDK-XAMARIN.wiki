@@ -13,7 +13,7 @@ The **configuration** and **initialization** steps can be done manually or by us
  // Android:
  GameAnalytics.Initialize(this, GA_Config.Json);
 
- //iOS:
+ // iOS:
  GameAnalytics.Initialize(GA_Config.Json);
 ```
 

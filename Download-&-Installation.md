@@ -57,10 +57,12 @@ To install the SDK library files from the Github repository do the following:
 > For Android you must also add some additional packages. 
 > Right-click on **Packages** folder, choose **Add packages...** and add the following.
 > 
-> Xamarin.Android.Support.v4  
-> Xamarin.Android.Support.v7.AppCompat  
-> Xamarin.GooglePlayServices.Analytics  
-> Xamarin.GooglePlayServices.Base  
+> Xamarin.Android.Support.v4
+> Xamarin.Android.Support.v7.AppCompat
+> Xamarin.GooglePlayServices.Ads
+> Xamarin.GooglePlayServices.Analytics
+> Xamarin.GooglePlayServices.AppIndexing
+> Xamarin.GooglePlayServices.Basement
 
 <br/>
 > :information_source:  

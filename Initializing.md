@@ -1,7 +1,3 @@
->:bulb:  
-> Don't have any keys yet?<br>
-> Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
-
 Below is an example on how to use the saved values from the Xamarin SDK add-in.
 
 iOS:

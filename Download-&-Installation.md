@@ -17,9 +17,10 @@ Download the latest add-in package directly from the github repository.
 <br/>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-XAMARIN/archive/master.zip)
 
-Unzip the downloaded file and take note of the .mpack file location. To install the add-in do the following depending on what OS you are on:
-- **Mac:** Xamarin Studio &#8594; Add-in Manager... &#8594; Install from file... &#8594; Select the .mpack file from where the is located
-- **Windows:** Tools &#8594; Add-in Manager... &#8594; Install from file... &#8594; Select the .mpack file from where it is located
+Unzip the downloaded add-in file and take note of the .mpack file location.  
+To install the add-in do the following depending on what OS you are on.
+- **Mac:** Xamarin Studio &#8594; Add-in Manager... &#8594; Install from file... &#8594; [select .mpack file]
+- **Windows:** Tools &#8594; Add-in Manager... &#8594; Install from file... &#8594; [select .mpack file]
 
 > :information_source:  
 > Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known Xamarin bug. Just disregard it.  

@@ -1,5 +1,5 @@
 To use GameAnalytics you need a **game key** and a **game secret** for each platform you are using (iOS / Android). 
- 
+
 > :information_source:  
 > **game key** is a unique identifier for your game.  
 > **secret key** is used to protect event data from being tampered with as it travels to the GameAnalytics servers. 

@@ -23,7 +23,7 @@ To install the add-in do the following depending on what OS you are on.
 - **Windows:** Tools &#8594; Add-in Manager... &#8594; Install from file... &#8594; [select .mpack file]
 
 > :information_source:  
-> Ignore the error message that might show up at the end of the add-in installation about failing to read the description. This is a known Xamarin bug. Just disregard it.  
+> Ignore this potential error message that might show up at the end of the add-in installation about failing to read the description. This is a known Xamarin bug. Just disregard it.  
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/installation_failed.png)
 

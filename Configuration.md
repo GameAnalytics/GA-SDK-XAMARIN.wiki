@@ -44,6 +44,10 @@ For certain types it is required to define a whitelist containing possible uniqu
  GameAnalytics.SetAvailableCustomDimensions02("whale", "dolphin");
  GameAnalytics.SetAvailableCustomDimensions03("horde", "alliance");
 ```
+<br>
+>:information_source:  
+> Each **resource currency** string should only contain [A-Za-z] characters.  
+
 <!--
 **Engine Version**
 

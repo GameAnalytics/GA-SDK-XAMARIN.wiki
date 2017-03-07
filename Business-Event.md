@@ -28,6 +28,19 @@ autoFetchReceipt | boolean | Auto fetch receipt or not | false
 <br>
 If the receipt is **null** (or is an invalid receipt) and autoFetchReceipt=false then the GA servers will register that amount as **not validated**. 
 
+###Android receipt json schema
+
+```
+{
+    "orderId": "<order_id>",
+    "packageName": "<package_name>",
+    "productId": "<product_id>",
+    "purchaseTime": 1484080095335,
+    "purchaseState": 0,
+    "purchaseToken": "<purchase_token>"
+}
+```
+
 Business event with auto fetch receipt (iOS7+)
 -------------------------
 Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above for iOS7+.

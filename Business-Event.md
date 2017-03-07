@@ -22,7 +22,7 @@ amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase.<br>Max 10 unique values. | EndOfLevel
-receipt          | base64 string  | The transaction receipt. Null allowed. | null
+receipt          | string  | The transaction receipt. Null allowed. | null
 autoFetchReceipt | boolean | Auto fetch receipt or not | false
 
 <br>
@@ -40,6 +40,8 @@ If the receipt is **null** (or is an invalid receipt) and autoFetchReceipt=false
     "purchaseToken": "<purchase_token>"
 }
 ```
+
+This will be encoded to base64 by the GameAnalytics Android library. As a result you should pass a string similar to the json above.
 
 Business event with auto fetch receipt (iOS7+)
 -------------------------

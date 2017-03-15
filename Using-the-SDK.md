@@ -6,7 +6,7 @@ Now we should be ready for adding code to activate the SDK!
 
 The **configuration** and **initialization** steps should be called inside the **FinishedLaunching** located in the **AppDelegate** class for iOS class and inside **OnCreate** located in the **MainActivity** class for Android.
 
-<br>
+&nbsp;
 The **configuration** and **initialization** steps can be done manually or by using the values saved in GA_Config using the Xamarin SDK add-in like so which will set all configurations and call initialize:
 
 ``` C#
@@ -17,14 +17,14 @@ The **configuration** and **initialization** steps can be done manually or by us
  GameAnalytics.Initialize(GA_Config.Json);
 ```
 
-<br>
+&nbsp;
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
-<br>
+&nbsp;
 Remember to add the GameAnalyticsSDK namespace whenever you need to call the SDK.
 ``` C#
  using GameAnalytisSDK;
 ```
 
-<br><br>
+
 [**NEXT &nbsp;→**](Configuration)

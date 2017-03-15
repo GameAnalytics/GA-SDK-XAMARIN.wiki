@@ -66,7 +66,7 @@ The SDK is designed to be as silent as possible and use few resources. You will 
 ###### Info Log Build
 The **info log** will output basic information about what is happening when your game is built for native.
 
-######Verbose Log Build
+###### Verbose Log Build
 The **verbose log** will output the event JSON data that is being sent to the GameAnalytics servers when your game is built for native.
 
 

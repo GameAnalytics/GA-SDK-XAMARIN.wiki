@@ -7,8 +7,9 @@ You need two parts to get the most out of the SDK for Xamarin.
 > Both parts can be downloaded directly from the Github repository.  
 > It is recommended to get the SDK library files from the **Xamarin Component Store** to get automatic notifications when new versions of the SDK is available.
 
-<br/>
-> :warning:  
+&nbsp;
+
+> :warning:     
 > When building for iOS the SDK only supports **iOS Unified builds**.
 
 <br/>

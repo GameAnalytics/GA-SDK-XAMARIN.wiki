@@ -59,4 +59,4 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 > For more information regarding business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 &nbsp;&nbsp;
-[**NEXT &nbsp;→**](Resource Event)
+[**NEXT &nbsp;→**](Resource-Event)

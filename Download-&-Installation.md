@@ -27,7 +27,7 @@ To install the add-in do the following depending on what OS you are on.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/installation_failed.png)
 
-<br>
+&nbsp;
 ## SDK library files
 
 ### Xamarin Component Store (recommended)
@@ -65,9 +65,9 @@ To install the SDK library files from the Github repository do the following:
 > Xamarin.GooglePlayServices.AppIndexing      
 > Xamarin.GooglePlayServices.Basement
 
-<br/>
+&nbsp;
 > :information_source:  
 > Target Android version must API level 22 or higher and for iOS 8.1 or higher
 
-<br><br>
-[**NEXT &nbsp;→**](Sign up and login)
+&nbsp;
+[**NEXT &nbsp;→**](Sign-up-and-login)

@@ -12,7 +12,7 @@ You need two parts to get the most out of the SDK for Xamarin.
 > :warning:     
 > When building for iOS the SDK only supports **iOS Unified builds**.
 
-<br/>
+&nbsp;
 ## Add-in package download
 Download the latest add-in package directly from the github repository.  
 <br/>

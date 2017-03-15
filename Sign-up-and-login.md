@@ -6,7 +6,7 @@ To use GameAnalytics you need a **game key** and a **game secret** for each plat
 
 Using the Xamarin Studio add-in (settings) it is possible to **sign up**/**login** and then create/retrieve these keys automatically.  
 
-##Sign up
+## Sign up
 To sign up within Xamarin right-click on your project and choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Under any of the menu item in this section you can click on the **Sign up** button to sign up.  
 During this process an account will be created with a studio containing one game.  
 You will be automatically logged in afterwards.
@@ -17,7 +17,7 @@ After you have signed up you will be asked to create a game. If your game is alr
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/appfigures_search.png) ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_xamarin/add_game_appfigures.png)
 
-##Login
+## Login
 To login right-click on your project and choose **Options** in the context menu and scroll down to the **GameAnalytics** section. Under any of the menu item in this section you can click on the **Login** button to open the login dialog and enter your credentials.
 
 After succesful login under the **Setup** menu item you can select a studio and game. When a game is selected, the **game key** and **secret key** will be automatically fetched and configured.
@@ -27,4 +27,4 @@ After succesful login under the **Setup** menu item you can select a studio and 
 > You can of course always create games manually in our [tool](http://go.gameanalytics.com) and locate the keys in the game settings.
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Xamarin)
+[**NEXT &nbsp;→**](Configure-Xamarin)

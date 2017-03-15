@@ -43,5 +43,5 @@ Android:
      ...
  }
 ```
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+&nbsp;&nbsp;
+[**NEXT &nbsp;→**](About-Events)

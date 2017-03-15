@@ -1,7 +1,7 @@
 [Home](Home)  
 SETUP
 ----------------------------------
-- [Download & Installation](Download & Installation)
+- [Download & Installation](https://github.com/GameAnalytics/GA-SDK-XAMARIN/wiki/Download-&-Installation)
 - [Sign up and login](Sign up and login)
 - [Configure Xamarin](Configure Xamarin)  
 

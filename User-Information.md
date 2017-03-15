@@ -5,10 +5,10 @@ During the game it is possible to set information about your users that will the
 * birthyear (age)
 
 > :information_source:<br>
-> These user values will persist cross session/game-launch.<br>
+> These user values will persist cross session/game-launch.
 > Set them to nil to reset.
 
-<br>
+
 Set gender.
 ``` C#
  GameAnalytics.SetGender(GAGender.Female);
@@ -24,7 +24,7 @@ Set Facebook ID.
  GameAnalytics.SetFacebookId("123456789012345");
 ```
 
-<br>
+
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
@@ -33,9 +33,10 @@ birthYear    | string   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
 <!--
-<br>
+
 > :information_source:  
 > Read more about user information [here](www.gameanalytics.com)
 -->
-<br><br>
+
+  
 [**NEXT &nbsp;→**](Debugging)

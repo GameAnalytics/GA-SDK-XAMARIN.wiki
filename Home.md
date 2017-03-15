@@ -8,7 +8,6 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 
 
 >:bulb:  
-<br>
 > Do you have your game registered at the GameAnalytics website?  
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
